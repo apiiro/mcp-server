@@ -13,14 +13,13 @@ This MCP server connects AI assistants to Apiiro's security analysis platform, p
 1. Open Cursor Settings > Tools & Integrations > MCP Tools
 2. Add a new MCP server with the URL: `https://mcp.apiiro.com/mcp`
 
-### Google Gemini Extension
+### Google Gemini CLI
 
-The Gemini extension is configured through `gemini-extension.json` and provides access to Apiiro's security analysis tools within the Gemini CLI environment.
+The Gemini CLI extension now lives in [apiiro/marketplace](https://github.com/apiiro/marketplace), together with the plugins for the other supported agents:
 
-**Configuration:**
-- Extension manifest: `gemini-extension.json`
-- Server endpoint: `https://mcp.apiiro.com/mcp`
-- Authentication: OAuth, optional `$APIIRO_API_TOKEN` bearer token
+```bash
+gemini extensions install https://github.com/apiiro/marketplace
+```
 
 ## Security Capabilities
 
